@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bali Family Adventure · 5 Days/4 Nights</title>
+<link rel="stylesheet" href="../../../assets/fonts.css">
+<link rel="stylesheet" href="../../../assets/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="tpl-xhs-white-editorial">
+<div class="deck">
+
+  <!-- 1. COVER -->
+  <section class="slide is-active">
+    <div class="xw-topline"></div>
+    <div class="xw-topbar">
+      <div class="xw-tag"><span class="dot"></span>Bali Trip · May 29 - June 2, 2026</div>
+      <div class="xw-page">01 / 07</div>
+    </div>
+    <div class="xw-kicker">Our Family Adventure</div>
+    <h1 class="xw-title">Bali Family Adventure<br><span class="xw-grad">5 Days • 4 Nights • Memories to Last a Lifetime</span></h1>
+    <p class="xw-sub">From volcanic sunrises to jungle swings, from beach clubs to rice terraces — this is our Bali story.</p>
+    <div class="xw-hero">
+      <div class="xw-quote">收集瞬间，而不仅仅是目的地</div>
+    </div>
+    <div class="xw-footer"><span>白底｜强重点｜旅行杂志风</span><span>Cover · 01</span></div>
+  </section>
+
+  <!-- 2. SECTION DIVIDER - Trip Overview -->
+  <section class="slide">
+    <div class="xw-topline"></div>
+    <div class="xw-topbar">
+      <div class="xw-tag"><span class="dot"></span>Journey Overview</div>
+      <div class="xw-page">02 / 07</div>
+    </div>
+    <div style="margin-top:100px">
+      <div class="xw-kicker" style="font-size:20px;letter-spacing:.2em;text-transform:uppercase;color:#98a2b3">Our Route Through Paradise</div>
+      <h1 class="xw-title" style="font-size:110px;margin-top:20px">Seminyak → Ubud → Kintamani → Telaga Waja → Seminyak</h1>
+      <p class="xw-sub" style="font-size:28px">五天四夜，体验巴厘岛的多样面貌</p>
+    </div>
+    <div class="xw-footer"><span>Section Divider</span><span>02 / 07</span></div>
+  </section>
+
+  <!-- 3. DAY 1: Arrival & Hip Seminyak Vibe -->
+  <section class="slide">
+    <div class="xw-topline"></div>
+    <div class="xw-topbar">
+      <div class="xw-tag"><span class="dot"></span>Day 1: Arrival & Hip Seminyak Vibe</div>
+      <div class="xw-page">03 / 07</div>
+    </div>
+    <h2 class="xw-title-md">Friday, May 29, 2026</h2>
+    <div class="xw-steps">
+      <div class="xw-step"><div class="xw-num">1</div><div class="xw-txt">4:00 PM - Flight Arrival: Touch down at I Gusti Ngurah Rai International Airport</div></div>
+      <div class="xw-step"><div class="xw-num">2</div><div class="xw-txt">5:30 PM - Check-in at Viva Dash Hotel Seminyak: Vibrant retro-designed boutique hotel in Seminyak's heart</div></div>
+      <div class="xw-step"><div class="xw-num">3</div><div class="xw-txt">6:15 PM - Sunset at Petitenget Beach: First Balinese ocean sunset</div></div>
+      <div class="xw-step"><div class="xw-num">4</div><div class="xw-txt">7:30 PM - Dinner at Biku: Local classic in 150-year-old Javanese Joglo building</div></div>
+    </div>
+    <div class="xw-hero"><div class="xw-quote" style="font-size:30px">「安静的海滩，适合散步和拍照，特别是在日落时分。」</div></div>
+    <div class="xw-footer"><span>Content · Steps</span><span>03 / 07</span></div>
+  </section>
+
+  <!-- 4. DAY 2: Rice Paddy Views & Off-Road Trails -->
+  <section class="slide">
+    <div class="xw-topline"></div>
+    <div class="xw-topbar">
+      <div class="xw-tag"><span class="dot"></span>Day 2: Rice Paddy Views & Off-Road Trails</div>
+      <div class="xw-page">04 / 07</div>
+    </div>
+    <h2 class="xw-title-md">Saturday, May 30, 2026</h2>
+    <div class="xw-grid-2">
+      <div class="xw-card soft-pink"><div class="xw-label">Morning</div><div class="main">8:30 AM - Breakfast at Viva Dash</div><div class="desc">Relaxed morning meal at the hotel</div></div>
+      <div class="xw-card soft-blue"><div class="xw-label">Activity</div><div class="main">10:00 AM - Depart for Ubud → 11:30 AM - ATV & Lunch at Outback Ubud Adventure</div><div class="desc">Quad biking through jungles, muddy river beds, and open rice field tracks</div></div>
+    </div>
+    <div class="xw-grid-2">
+      <div class="xw-card soft-green"><div class="xw-label">Afternoon</div><div class="main">1:30 PM - Local buffet lunch included</div><div class="desc">After the muddy trail ride</div></div>
+      <div class="xw-card soft-orange"><div class="xw-label">Evening</div><div class="main">3:00 PM - Check-in at The Mansion Resort Hotel & Spa → 7:00 PM - Dinner at Murni's Warung</div><div class="desc">Iconic cliffside restaurant with jungle river views</div></div>
+    </div>
+    <div class="xw-footer"><span>Content · Grid 2x2</span><span>04 / 07</span></div>
+  </section>
+
+  <!-- 5. DAY 3: Volcano Sunrise, Local Pork & Valley Swings -->
+  <section class="slide">
+    <div class="xw-topline"></div>
+    <div class="xw-topbar">
+      <div class="xw-tag"><span class="dot"></span>Day 3: Volcano Sunrise, Local Pork & Valley Swings</div>
+      <div class="xw-page">05 / 07</div>
+    </div>
+    <h2 class="xw-title-md">Sunday, May 31, 2026</h2>
+    <div class="xw-steps">
+      <div class="xw-step"><div class="xw-num">1</div><div class="xw-txt">3:00 AM - Early Mount Batur Jeep Pickup: Beat the crowds for sunrise</div></div>
+      <div class="xw-step"><div class="xw-num">2</div><div class="xw-txt">Witness: Sunrise over volcano peak and Lake Batur + off-road photography on black lava sand fields</div></div>
+      <div class="xw-step"><div class="xw-num">3</div><div class="xw-txt">8:00 AM - Leave Kintamani → 9:00 AM - Breakfast at The Mansion</div></div>
+      <div class="xw-step"><div class="xw-num">4</div><div class="xw-txt">12:00 PM - Lunch at Babi Guling Gung Cung: Famous spit-roasted suckling pig with ultra-crispy crackling</div></div>
+      <div class="xw-step"><div class="xw-num">5</div><div class="xw-txt">1:30 PM - Valley Swings at Uma Ceking: Giant swings over emerald rice terraces</div></div>
+      <div class="xw-step"><div class="xw-num">6</div><div class="xw-txt">3:30 PM - Return to The Mansion → 7:00 PM - Dinner at Warung Mendez</div><div class="desc">Flavor-packed Indonesian comfort food</div></div>
+    </div>
+    <div class="xw-hero"><div class="xw-quote" style="font-size:30px">「飞跃戏剧性的、连绵起伏的翠绿梯田，拍下令人难以置信的照片」</div></div>
+    <div class="xw-footer"><span>Content · Steps</span><span>05 / 07</span></div>
+  </section>
+
+  <!-- 6. DAY 4: Wild River Rafting & Shifting to Seminyak -->
+  <section class="slide">
+    <div class="xw-topline"></div>
+    <div class="xw-topbar">
+      <div class="xw-tag"><span class="dot"></span>Day 4: Wild River Rafting & Shifting to Seminyak</div>
+      <div class="xw-page">06 / 07</div>
+    </div>
+    <h2 class="xw-title-md">Monday, June 1, 2026</h2>
+    <div class="xw-grid-2">
+      <div class="xw-card soft-pink"><div class="xw-label">Morning</div><div class="main">9:00 AM - Breakfast & Resort Check-out</div><div class="desc">Enjoy breakfast at The Mansion before departing</div></div>
+      <div class="xw-card soft-blue"><div class="xw-label">Activity</div><div class="main">11:00 AM - Transit to East Bali → 1:00 PM - Telaga Waja White Water Rafting</div><div class="desc">Class III-IV rapids with famous 4-meter dam drop</div></div>
+    </div>
+    <div class="xw-grid-2">
+      <div class="xw-card soft-green"><div class="xw-label">Afternoon</div><div class="main">3:30 PM - Late Lunch at Rafting Base</div><div class="desc">Hot Indonesian buffet lunch overlooking river hills</div></div>
+      <div class="xw-card soft-orange"><div class="xw-label">Evening</div><div class="main">4:30 PM - Drive Southwest to Seminyak → 6:30 PM - Check-in at Ramada Encore Seminyak</div><div class="desc">Unpack and relax after the adventure</div></div>
+    </div>
+    <div class="xw-grid-2">
+      <div class="xw-card soft-purple"><div class="xw-label">Night</div><div class="main">7:45 PM - Comfort Dinner at Bakmi & Bubur Ayam Djie Tjap</div><div class="desc">Yamien dry noodles & chicken porridge - the ultimate comforting meal</div></div>
+      <div class="xw-card soft-pink"><div class="xw-label">Note</div><div class="main">Have a spectacular time navigating the rapids and the lava fields!</div><div class="desc">As mentioned in your itinerary</div></div>
+    </div>
+    <div class="xw-footer"><span>Content · Grid 2x2</span><span>06 / 07</span></div>
+  </section>
+
+  <!-- 7. DAY 5: Departure & Memories -->
+  <section class="slide">
+    <div class="xw-topline"></div>
+    <div class="xw-topbar">
+      <div class="xw-tag"><span class="dot"></span>Day 5: Departure & Memories</div>
+      <div class="xw-page">07 / 07</div>
+    </div>
+    <h2 class="xw-title-md">Tuesday, June 2, 2026</h2>
+    <div class="xw-steps">
+      <div class="xw-step"><div class="xw-num">1</div><div class="xw-txt">11:00 AM - Check-out & Airport Bound: Slow morning to pack, then head south to the airport</div></div>
+      <div class="xw-step"><div class="xw-num">2</div><div class="xw-txt">3:05 PM - Departing Flight: Board international flight back home</div></div>
+    </div>
+    <div class="xw-hero">
+      <div class="xw-quote">Thank you for sharing this adventure with us.<br>May the memories of volcanic sunrises, jungle swings, beach clubs, and rice terraces stay with you forever.</div>
+    </div>
+    <div class="xw-footer"><span>Content · Steps</span><span>07 / 07</span></div>
+  </section>
+
+</div>
+<script src="../../../assets/runtime.js"></script>
+</body>
+</html>
