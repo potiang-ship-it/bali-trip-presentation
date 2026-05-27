@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bali Trip Preview - Dark Botanical</title>
+    <style>
+        :root {
+            --bg-primary: #0f0f0f;
+            --text-primary: #e8e4df;
+            --text-secondary: #9a9590;
+            --accent-warm: #d4a574;
+            --accent-pink: #e8b4b8;
+            --accent-gold: #c9b896;
+            --font-display: 'Cormorant', serif;
+            --font-body: 'IBM Plex Sans', sans-serif;
+            --size-4: clamp(1rem, 0.875rem + 0.5vw, 1.25rem);
+            --size-5: clamp(1.25rem, 1.0625rem + 0.5vw, 1.5rem);
+            --size-6: clamp(1.5rem, 1.25rem + 0.5vw, 2rem);
+            --size-8: clamp(2rem, 1.75rem + 0.5vw, 2.5rem);
+            --size-10: clamp(2.5rem, 2.125rem + 0.5vw, 3rem);
+            --space-2: clamp(0.5rem, 0.375rem + 0.25vw, 0.75rem);
+            --space-4: clamp(1rem, 0.75rem + 0.5vw, 1.5rem);
+            --space-6: clamp(1.5rem, 1.25rem + 0.5vw, 2rem);
+            --space-8: clamp(2rem, 1.5rem + 0.5vw, 2.5rem);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { height: 100%; }
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .slide {
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden;
+            padding: var(--space-8);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+        .slide-content { max-width: 800px; margin: 0 auto; }
+        h1 { 
+            font-family: var(--font-display);
+            font-weight: 600;
+            font-size: var(--size-10);
+            margin-bottom: var(--space-4);
+            color: var(--text-primary);
+            line-height: 1.2;
+        }
+        h2 {
+            font-family: var(--font-display);
+            font-weight: 600;
+            font-size: var(--size-8);
+            margin-bottom: var(--space-4);
+            color: var(--accent-warm);
+        }
+        p { 
+            font-size: var(--size-5);
+            margin-bottom: var(--space-4);
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        .accent { color: var(--accent-pink); }
+        .logo { 
+            width: 80px; height: 80px; 
+            background: radial-gradient(circle, var(--accent-gold) 0%, transparent 70%);
+            margin: 0 auto var(--space-6);
+            border-radius: 50%;
+        }
+        .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="slide-content reveal">
+            <div class="logo"></div>
+            <h1>Bali Family Adventure</h1>
+            <p class="accent">5 Days • 4 Nights • Memories to Last a Lifetime</p>
+            <p>From volcanic sunrises to jungle swings, from beach clubs to rice terraces — this is our Bali story.</p>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
